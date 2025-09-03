@@ -1,0 +1,10 @@
+{
+  "welcome": "Welcome",
+  "save": "Save",
+  "sign_in": "Sign in",
+  "hello_user": "Hello {{name}}",
+  "users": "Users",
+  "profile": "Profile",
+  "settings": "Settings",
+  "dark_mode": "Dark mode"
+}
